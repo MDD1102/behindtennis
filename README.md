@@ -25,4 +25,4 @@ python3 build.py ../tennis-sackmann-archive   # 需要 Python 3.10+
 | A | 留空 | 185.199.109.153 |
 | A | 留空 | 185.199.110.153 |
 | A | 留空 | 185.199.111.153 |
-| CNAME | www | `<GitHub 用户名>.github.io` |
+| CNAME | www | `mdd1102.github.io` |
