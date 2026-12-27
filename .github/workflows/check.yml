@@ -1,0 +1,13 @@
+name: check
+on: [push]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 取固定版本的数据快照
+        run: |
+          git init -q data/raw/tennis-sackmann-archive && cd data/raw/tennis-sackmann-archive
+          git fetch -q --depth 1 https://github.com/Aneeshers/tennis-sackmann-archive 83733587353df8a41f2fd4f516147d5aa83f5a8d
+          git checkout -q FETCH_HEAD
+      - run: python3 checks/check.py
